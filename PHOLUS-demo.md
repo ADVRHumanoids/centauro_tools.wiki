@@ -38,7 +38,8 @@ rosservice call /xbotcore/cartesian/load_controller "controller_name: 'WheeledMo
 
 Possibly use the unicycle control
 ```
-rosservice call /xbotcore/cartesian/pelvis/set_task_properties "control_mode: 'velocity' base_link: ''" 
+rosservice call /xbotcore/cartesian/pelvis/set_task_properties "control_mode: 'velocity'
+base_link: ''" 
 rosrun centauro_tools unicycle_tracking __ns:=/xbotcore/cartesian _u_max:=1.0
 ```
 
