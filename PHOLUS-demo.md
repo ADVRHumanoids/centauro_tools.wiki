@@ -3,7 +3,7 @@
 Set the XBot config file for centauro inside the CartesianInterface repo (currently on the _config_refactor_ branch):
 
 ```
-set_xbot_config $ROBOTOLOGY_ROOT/external/CartesianInterface/xbotcore/configs/centauro_simple_example.yaml
+set_xbot_config $ROBOTOLOGY_ROOT/external/CartesianInterface/xbotcore/configs/pholus_demo.yaml
 ```
 
 Start gazebo:
